@@ -1,0 +1,11 @@
+spring:
+  mvc:
+    apiversion:
+      use:
+        header: API-Version
+  application:
+    name: lab-spring-new-features
+
+
+message:
+  type: email
